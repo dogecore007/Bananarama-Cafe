@@ -1,0 +1,16 @@
+# .gitignore content
+# Ignore media and large files
+*.wav
+*.mp4
+*.zip
+*.ini
+desktop.ini
+
+# Ignore application/software/temporary folders
+BandLab/
+FabFilter/
+VST3 Presets/
+Visual Studio 2022/
+Meta Business Suite.html
+Meta Business Suite_files/
+edit/
